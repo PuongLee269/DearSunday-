@@ -31,19 +31,43 @@ ARTICLES = [
     },
     {
         "slug": "homestay-thue-theo-gio-ha-noi", "n": "02", "tag": "THUÊ HOMESTAY THEO GIỜ · HÀ NỘI",
-        "title": "Thuê homestay theo giờ ở Hà Nội: cách chọn khung phù hợp",
-        "desc": "Cách chọn thời lượng thuê homestay ở Hà Nội theo mục đích chuyến đi, thời gian di chuyển, giờ nhận-trả và chi phí cần xác nhận.",
-        "image": "room-living-room.webp", "alt": "Không gian phòng khách sáng tại DearSunday, private homestay ở Hà Nội",
-        "modified": "2026-11-12",
-        "faq_q": "Khung ban ngày của DearSunday có phải tính tiền từng giờ không?",
-        "faq_a": "Page giới thiệu khung ban ngày cố định 12:30–20:30 (8 tiếng), không phải gói tính phí từng giờ. Hỏi Page mức phí hiện tại cho ngày bạn muốn đi.",
-        "toc": [("Bắt đầu từ việc bạn muốn làm", "muc-tieu"), ("So giờ thực dùng với thời lượng thuê", "thoi-luong"), ("Xác nhận giờ nhận và trả", "nhan-tra"), ("Đừng chỉ so giá ban đầu", "chi-phi")],
-        "body": """<p class="lead">Cụm từ <strong>homestay thuê theo giờ Hà Nội</strong> có thể chỉ nhiều cách tính thời gian khác nhau. Có nơi chia theo từng giờ, có nơi bán một khung ban ngày cố định. Trước khi đặt, hãy kiểm tra giờ bắt đầu, giờ kết thúc và tổng thời lượng thực sự có mặt — đừng chỉ dựa vào tên gói.</p>
-<h2 id="muc-tieu">Bắt đầu từ việc bạn muốn làm</h2><p>Buổi nghỉ ngắn, một buổi hẹn dài và chuyến qua đêm là ba mục đích khác nhau. Viết ra điều quan trọng nhất: nghỉ ngơi, có không gian riêng, kỷ niệm dịp đặc biệt hay cùng làm một hoạt động. Sau đó chọn nơi và khung giờ đáp ứng mục đích đó.</p><p>Nếu muốn thử vẽ hoặc nấu ăn cùng nhau, cần tính cả thời gian nhận phòng, sắp xếp đồ, làm hoạt động và nghỉ. Nếu chỉ muốn thư giãn, một lịch trình ít điểm dừng có thể hợp hơn.</p>
-<h2 id="thoi-luong">So thời gian thực dùng với thời lượng thuê</h2><p>Tính từ lúc dự kiến đến nơi đến lúc cần rời đi. Cộng thêm thời gian đi lại, ăn uống và khoảng đệm trước giờ trả phòng. Nếu khung thuê vừa khít trên giấy, chỉ một chặng đường trễ cũng có thể làm buổi hẹn bị gấp.</p><p>DearSunday giới thiệu khung ban ngày cố định 12:30–20:30, tổng cộng 8 tiếng; đây không phải giá theo từng giờ. Page cũng có khung qua đêm 14:00–11:00 hôm sau và mục “Chỉ ở đêm” 22:00–11:00. Hãy nhắn Page kiểm tra khung phù hợp và lịch còn trống. Bạn có thể xem <a href="../index.html">thông tin homestay DearSunday tại Thanh Xuân</a> trước khi so sánh các lựa chọn.</p>
-<h2 id="nhan-tra">Xác nhận giờ nhận phòng và trả phòng</h2><p>Hỏi rõ thời điểm bắt đầu tính giờ, cách nhận hướng dẫn vào nơi ở, giờ kết thúc và quy trình trả phòng. Nếu có khả năng đến trễ, hỏi trước cách xử lý; đừng mặc định giờ trả phòng được lùi theo giờ đến. Lưu thông tin xác nhận trong cùng một cuộc trò chuyện để dễ xem lại.</p>
-<h2 id="chi-phi">Đừng chỉ so giá ban đầu</h2><p>Hãy đề nghị xác nhận tổng chi phí cho đúng ngày và khung giờ, khoản nào đã bao gồm, phí hoạt động nếu có, cách đặt cọc/thanh toán và điều kiện thay đổi hoặc hủy. Giá và dịch vụ có thể tùy ngày hoặc lựa chọn, nên dùng báo giá Page xác nhận thay vì số liệu cũ trên bài viết.</p><div class="callout">Một khung giờ phù hợp là khung bạn có thể tận hưởng thoải mái sau khi đã tính đường đi, giờ nhận-trả và hoạt động dự định.</div><p>DearSunday ở khu vực Triều Khúc, Thanh Xuân. Địa chỉ chi tiết gửi riêng sau khi đặt. Nếu bạn đang tìm chỗ nghỉ riêng cho hai người tại khu vực này, xem <a href="homestay-rieng-tu-cho-cap-doi-thanh-xuan.html">các điểm cần biết khi chọn homestay riêng tư ở Thanh Xuân</a>. Nhắn Page từ khóa <strong>“Sun”</strong> để hỏi lịch và các khoản cần xác nhận.</p>""",
+        "title": "Homestay theo giờ Hà Nội: Private Stay 4 giờ cho 1–2 người",
+        "desc": "DearSunday có gói homestay riêng tư 4 giờ cho 1–2 người tại Triều Khúc, Thanh Xuân. Tìm hiểu không gian và những thông tin cần xác nhận trước khi đặt.",
+        "image": "room-cozy-details.webp", "alt": "Góc trang trí ấm cúng trong không gian riêng tư DearSunday",
+        "modified": "2026-11-28",
+        "faq_q": "DearSunday có gói thuê homestay 4 giờ không?",
+        "faq_a": "Có. DearSunday có gói lưu trú 4 giờ dành cho 1–2 người. Giờ bắt đầu, giá và điều kiện áp dụng cần được Page xác nhận theo ngày.",
+        "faq_extra": [("DearSunday phù hợp với bao nhiêu người?", "DearSunday là private stay dành cho 1–2 người. Hãy xác nhận lịch và thông tin đặt với Page."), ("Có thể làm hoạt động gì trong buổi ở?", "DearSunday giới thiệu các hoạt động như vẽ, nặn đất sét hoặc nấu ăn. Lựa chọn, thời lượng, vật liệu và chi phí cần hỏi Page trước; đừng mặc định hoạt động hay dụng cụ có sẵn.")],
+        "toc": [("Gói lưu trú 4 giờ tại DearSunday", "bon-gio"), ("Không gian dành cho hai người", "khong-gian"), ("Ý tưởng hoạt động cùng nhau", "hoat-dong"), ("Kiểm tra lịch và xác nhận chi tiết", "xac-nhan")],
+        "body": """<p class="lead">DearSunday có <strong>gói homestay 4 giờ cho 1–2 người</strong> tại Triều Khúc, Thanh Xuân. Đây là lựa chọn riêng tư để hai người nghỉ ngơi, trò chuyện hoặc cùng tận hưởng một trải nghiệm. Giờ bắt đầu, giá và điều kiện áp dụng cần xác nhận theo ngày; xem <a href="../lich.html">lịch phòng DearSunday</a> rồi nhắn Page để hỏi khung 4 giờ phù hợp.</p>
+<h2 id="bon-gio">Gói lưu trú 4 giờ tại DearSunday</h2><p>Gói 4 giờ dành cho 1–2 người, phù hợp nếu hai bạn muốn dành một khoảng thời gian riêng trong ngày. Khi hỏi lịch, gửi ngày dự định và khung giờ mong muốn để Page kiểm tra khả năng sắp xếp. Bài viết không ấn định giờ bắt đầu cụ thể; hãy xác nhận giờ nhận và giờ kết thúc với Page trước khi lên kế hoạch di chuyển.</p><p>Giá và điều kiện đặt cũng cần được Page xác nhận cho ngày bạn chọn. Hỏi rõ tổng chi phí, nội dung đã bao gồm, cách xác nhận đặt và các quy định liên quan trước khi chốt.</p>
+<h2 id="khong-gian">Chọn nhịp nghỉ phù hợp cho hai người</h2><p>Một khoảng ở riêng có thể dành cho nghỉ ngơi, trò chuyện hoặc một buổi hẹn giản dị. DearSunday hướng tới trải nghiệm riêng tư, yên tĩnh và ấm cúng cho 1–2 người tại Triều Khúc, Thanh Xuân. Khi xem ảnh và thông tin, hãy tự cân nhắc liệu không gian có hợp với điều hai bạn muốn làm; nếu có yêu cầu cụ thể, hỏi Page thay vì suy luận từ hình ảnh.</p><p>Địa chỉ chi tiết được gửi riêng sau khi đặt. Khi hỏi đường đi, chỉ cần trao đổi riêng với Page và tránh đăng thông tin vị trí cụ thể ở nơi công khai.</p>
+<h2 id="hoat-dong">Nếu muốn cùng làm một hoạt động</h2><p>Vẽ, nặn đất sét hoặc nấu ăn có thể là ý tưởng để hai người cùng trải nghiệm trong một buổi hẹn. DearSunday có giới thiệu những lựa chọn này, nhưng hoạt động nào có vào ngày bạn muốn, thời lượng, vật liệu hoặc dụng cụ đi kèm và chi phí đều cần được Page xác nhận. Nếu hoạt động quan trọng với kế hoạch, hỏi trước khi đặt và chừa thời gian cho việc nghỉ ngơi, trò chuyện.</p><p>Bạn có thể xem thêm <a href="hen-ho-sang-tao-ve-nan-nau.html">gợi ý buổi hẹn cùng vẽ, nặn đất sét hoặc nấu ăn</a>; bài đó là ý tưởng tham khảo, không thay cho xác nhận dịch vụ hiện tại.</p>
+<h2 id="xac-nhan">Kiểm tra lịch và xác nhận chi tiết</h2><p>Xem <a href="../lich.html">lịch phòng</a> để chọn ngày dự kiến, sau đó nhắn DearSunday hỏi khung 4 giờ. Hãy xác nhận:</p><ul class="quick-list"><li>Giờ bắt đầu và kết thúc khả dụng trong ngày bạn muốn</li><li>Tổng giá và các khoản đã bao gồm</li><li>Điều kiện đặt, xác nhận lịch và quy định lưu trú</li><li>Nếu muốn hoạt động: lựa chọn, thời lượng, vật liệu/dụng cụ và chi phí</li></ul><p>DearSunday giới thiệu các hoạt động như vẽ, nặn đất sét hoặc nấu ăn; khả năng cung cấp và dụng cụ đi kèm tùy xác nhận của Page. Nhắn ngày, số người và khung giờ mong muốn để được tư vấn cụ thể.</p>""",
     },
+    {
+        "slug": "homestay-cho-2-nguoi-theo-gio-trai-nghiem",
+        "n": "07", "tag": "HOMESTAY THEO GIỜ · TRẢI NGHIỆM CHO HAI NGƯỜI",
+        "title": "Homestay theo giờ cho cặp đôi: làm gì trong 4 tiếng?",
+        "desc": "Tìm homestay cho 2 người theo giờ ở Hà Nội? Gợi ý chọn một hoạt động chung, giữ nhịp buổi hẹn thoải mái và xác nhận gói 4 giờ của DearSunday.",
+        "published": "2026-11-28",
+        "modified": "2026-11-28",
+        "image": "room-bedroom-art.webp",
+        "alt": "Góc phòng ấm cúng tại DearSunday dành cho buổi hẹn riêng của hai người",
+        "faq_q": "DearSunday có gói theo giờ cho hai người không?",
+        "faq_a": "DearSunday có gói lưu trú 4 giờ dành cho 1–2 người. Giờ bắt đầu, giá, hoạt động có thể chọn và điều kiện áp dụng cần được Page xác nhận theo ngày.",
+        "faq_extra": [
+            ("Nên chọn hoạt động nào cho một buổi ở ngắn?", "Hai bạn có thể chọn một ý tưởng như vẽ, nặn đất sét hoặc nấu ăn, rồi hỏi Page xem lựa chọn nào hiện có, thời lượng và chi phí. Không nên mặc định vật liệu hay dụng cụ được chuẩn bị sẵn."),
+            ("Có thể tự chọn giờ bắt đầu không?", "Hãy gửi ngày dự định và khung giờ mong muốn để Page kiểm tra khả năng sắp xếp. Khung bắt đầu và kết thúc cần được xác nhận trước khi đặt.")
+        ],
+        "toc": [("Bắt đầu từ điều hai bạn muốn cùng làm", "chon-trai-nghiem"), ("Một hoạt động chính là đủ", "mot-hoat-dong"), ("Chừa chỗ cho nghỉ ngơi và trò chuyện", "giu-nhip"), ("Hỏi rõ gói theo giờ trước khi đặt", "hoi-lich")],
+        "body": """<p class="lead">Khi tìm <strong>homestay cho 2 người theo giờ</strong>, có thể bạn đang muốn có một khoảng riêng để nghỉ ngơi và cùng làm điều gì đó, thay vì chạy qua nhiều điểm trong thành phố. DearSunday ở Triều Khúc, Thanh Xuân có gói lưu trú 4 giờ cho 1–2 người. Bài này gợi ý cách chọn nhịp cho buổi ở; thời gian bắt đầu, chi phí và hoạt động cụ thể cần hỏi Page theo ngày.</p>
+<h2 id="chon-trai-nghiem">Bắt đầu từ điều hai bạn muốn cùng làm</h2><p>Trước khi chọn chỗ, mỗi người có thể nói một điều mình muốn có trong buổi hẹn: nghỉ yên tĩnh, trò chuyện lâu hơn hay thử một hoạt động mới. Tìm phần giao nhau giữa hai mong muốn ấy. Cách này giúp chọn một kế hoạch vừa sức, thay vì cố lấp đầy cả bốn giờ.</p><p>DearSunday hướng đến không gian riêng tư, yên tĩnh và ấm cúng cho 1–2 người. Xem <a href="../about.html">thông tin về DearSunday</a> để hiểu khu vực và trải nghiệm được giới thiệu; nếu có yêu cầu cụ thể về không gian, hãy hỏi Page trước.</p>
+<h2 id="mot-hoat-dong">Một hoạt động chính là đủ</h2><p>Vẽ, nặn đất sét hoặc nấu ăn là những gợi ý để hai người cùng bắt đầu câu chuyện và phối hợp với nhau. Hãy chọn hoạt động cả hai đều thấy thoải mái. Không cần đặt mục tiêu phải hoàn thành tác phẩm hay món ăn thật chỉn chu; phần đáng nhớ có thể nằm ở cách hai bạn cùng thử.</p><p>DearSunday giới thiệu các lựa chọn hoạt động này, nhưng hoạt động nào có vào ngày muốn đi, thời lượng, vật liệu hoặc dụng cụ đi kèm và chi phí đều cần Page xác nhận. Nếu đó là lý do chính để đặt, hãy hỏi trước để biết lựa chọn thực tế rồi mới quyết định.</p><p>Xem thêm <a href="hen-ho-sang-tao-ve-nan-nau.html">các ý tưởng buổi hẹn cùng vẽ, nặn đất sét hoặc nấu ăn</a> để chọn điều hợp với hai bạn.</p>
+<h2 id="giu-nhip">Chừa chỗ cho nghỉ ngơi và trò chuyện</h2><p>Một buổi ở riêng không cần thành lịch trình dày đặc. Hai bạn có thể dành một phần thời gian cho hoạt động, một phần để nghỉ và trò chuyện. Nếu cần chuẩn bị hoặc dọn dẹp sau hoạt động, hỏi trước thời lượng để buổi hẹn không bị vội.</p><p>Gói 4 giờ của DearSunday dành cho 1–2 người. Đây là khoảng lưu trú, còn giờ bắt đầu, giờ kết thúc và khả năng đặt theo khung mong muốn cần được Page xác nhận. Địa chỉ chi tiết được gửi riêng sau khi đặt.</p>
+<h2 id="hoi-lich">Hỏi rõ gói theo giờ trước khi đặt</h2><p>Để nhận thông tin phù hợp, gửi Page DearSunday ngày dự định, số người và khung giờ muốn hỏi. Xác nhận những điểm sau trước khi chốt:</p><ul class="quick-list"><li>Giờ nhận và giờ kết thúc trong ngày đó</li><li>Tổng chi phí và nội dung đã bao gồm</li><li>Hoạt động nào có thể chọn, thời lượng và vật liệu/dụng cụ</li><li>Điều kiện đặt và quy định lưu trú</li></ul><p>Nếu muốn xem đúng bài về gói lưu trú, đọc thêm <a href="homestay-thue-theo-gio-ha-noi.html">thông tin gói 4 giờ tại DearSunday</a>, sau đó nhắn Page để kiểm tra lịch và chi tiết hiện tại.</p>""",
+    },
+
     {
         "slug": "hen-ho-sang-tao-ve-nan-nau", "n": "03", "tag": "Ý TƯỞNG HẸN HÒ · CÙNG SÁNG TẠO",
         "title": "Một buổi hẹn sáng tạo: cùng vẽ, nặn đất sét hay nấu ăn?",
@@ -108,12 +132,15 @@ ARTICLES = [
 
 for index, a in enumerate(ARTICLES):
     toc = "".join(f'<li><a href="#{anchor}">{escape(title)}</a></li>' for title, anchor in a["toc"])
-    related = [ARTICLES[(index + offset) % len(ARTICLES)] for offset in (1, 2, 3)]
+    if a["slug"] == "homestay-thue-theo-gio-ha-noi":
+        related = [next(item for item in ARTICLES if item["slug"] == slug) for slug in ("homestay-cho-2-nguoi-theo-gio-trai-nghiem", "homestay-rieng-tu-cho-cap-doi-thanh-xuan", "hen-ho-sang-tao-ve-nan-nau")]
+    else:
+        related = [ARTICLES[(index + offset) % len(ARTICLES)] for offset in (1, 2, 3)]
     related_html = "".join(f'<a href="{escape(item["slug"])}.html"><small>GUIDE {item["n"]} · {escape(item["tag"])}</small><strong>{escape(item["title"])}</strong></a>' for item in related)
     words = len(re.sub(r"<[^>]+>", " ", a["body"]).split())
     faq_extra_html = "".join(f'<details><summary>{escape(question)}</summary><p>{escape(answer)}</p></details>' for question, answer in a.get("faq_extra", []))
     reading_minutes = max(1, (words + 159) // 160)
-    ld = {"@context":"https://schema.org","@type":"BlogPosting","headline":a["title"],"description":a["desc"],"wordCount":words,"datePublished":"2026-10-31","dateModified":a.get("modified", "2026-10-31"),"inLanguage":"vi","author":{"@type":"Organization","name":"Cẩm nang DearSunday"},"publisher":{"@type":"Organization","name":"DearSunday","sameAs":PAGE}}
+    ld = {"@context":"https://schema.org","@type":"BlogPosting","headline":a["title"],"description":a["desc"],"wordCount":words,"datePublished":a.get("published", "2026-10-31"),"dateModified":a.get("modified", "2026-10-31"),"inLanguage":"vi","author":{"@type":"Organization","name":"Cẩm nang DearSunday"},"publisher":{"@type":"Organization","name":"DearSunday","sameAs":PAGE}}
     breadcrumb_ld = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":SITE},{"@type":"ListItem","position":2,"name":"Cẩm nang","item":SITE+"#bai-viet"},{"@type":"ListItem","position":3,"name":a["tag"].title()}]}
     image_stem = Path(a["image"]).stem
     cover_width = 2000 if a["image"] in {"room-bedroom-art.webp", "room-living-plants.webp", "room-living-sofa.webp"} else 1126
@@ -127,6 +154,7 @@ for index, a in enumerate(ARTICLES):
 <div class="article-layout"><aside class="article-aside"><strong>TRONG BÀI NÀY</strong><ul>{toc}</ul><a class="aside-cta" href="{PAGE}" target="_blank" rel="noopener noreferrer"><b>Hỏi lịch DearSunday ↗</b>Địa chỉ chi tiết được gửi riêng sau khi đặt.</a></aside><article class="prose">{a['body']}<div class="faq-block"><h2 id="faq">Câu hỏi thường gặp</h2><details><summary>{escape(a['faq_q'])}</summary><p>{escape(a['faq_a'])}</p></details>{faq_extra_html}</div><div class="cta-box"><strong>Một ngày của hai bạn, theo cách riêng.</strong><p>Nhắn Page DearSunday để hỏi lịch trống và xác nhận thông tin mới nhất.</p><a href="{PAGE}" target="_blank" rel="noopener noreferrer">NHẮN DEARSUNDAY ↗</a></div></article></div>
 <section class="related"><div class="shell"><p>KEEP READING</p><h2>Đọc thêm từ Cẩm nang.</h2><div class="related-links">{related_html}</div></div></section></main>
 <footer class="footer shell"><a class="brand" href="../index.html">Dear<span>Sunday</span><i>Journal</i></a><span>TRIỀU KHÚC · THANH XUÂN · HÀ NỘI</span><a href="../lich.html">Lịch phòng</a><a href="{PAGE}" target="_blank" rel="noopener noreferrer">Facebook DearSunday ↗</a><small>© 2026 DearSunday Journal</small></footer></body></html>'''
+    page = page.replace("/ 06 &nbsp; · &nbsp;", f"/ {len(ARTICLES):02d} &nbsp; · &nbsp;")
     (ROOT / "blog" / f"{a['slug']}.html").write_text(page, encoding="utf-8")
 
 print(f"Wrote {len(ARTICLES)} blog articles")
