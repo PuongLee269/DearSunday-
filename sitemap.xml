@@ -40,6 +40,12 @@
     </image:image>
   </url>
   <url>
+    <loc>https://dearsunday.moriclass.com/blog/hen-ho-ha-noi-ngay-mua.html</loc>
+    <image:image>
+      <image:loc>https://dearsunday.moriclass.com/images/room-living-plants.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://dearsunday.moriclass.com/blog/hen-ho-sang-tao-ve-nan-nau.html</loc>
     <image:image>
       <image:loc>https://dearsunday.moriclass.com/images/room-bedroom-art.webp</image:loc>
@@ -73,6 +79,18 @@
     <loc>https://dearsunday.moriclass.com/blog/lich-hen-ho-ban-ngay-8-tieng.html</loc>
     <image:image>
       <image:loc>https://dearsunday.moriclass.com/images/room-reading-corner.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dearsunday.moriclass.com/blog/mot-minh-o-ha-noi-nghi-ngoi.html</loc>
+    <image:image>
+      <image:loc>https://dearsunday.moriclass.com/images/room-bedroom-art.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dearsunday.moriclass.com/blog/nau-an-cho-hai-nguoi-khi-thue-homestay.html</loc>
+    <image:image>
+      <image:loc>https://dearsunday.moriclass.com/images/room-cozy-details.webp</image:loc>
     </image:image>
   </url>
 </urlset>

@@ -3,6 +3,8 @@ from html import escape
 import json
 import re
 
+from journal_guides import JOURNAL_GUIDES
+
 ROOT = Path(__file__).parent
 (ROOT / "blog").mkdir(exist_ok=True)
 PAGE = "https://www.facebook.com/profile.php?id=61594563777409"
@@ -129,6 +131,8 @@ ARTICLES = [
 <h2 id="tin-nhan-mau">Tin nhắn mẫu để hỏi lịch</h2><div class="callout">“Chào DearSunday, mình muốn hỏi lịch ngày [ngày] cho [số người], khung [ban ngày/qua đêm]. Cho mình xin tổng chi phí, thông tin hoạt động [nếu muốn], cách xác nhận đặt và hướng dẫn nhận địa chỉ riêng nhé.”</div><p>Tin nhắn càng cụ thể thì Page càng dễ kiểm tra lịch và trả lời đúng nhu cầu. Với DearSunday, có thể gửi từ khóa <strong>“Sun”</strong> để hỏi lịch trống.</p>""",
     },
 ]
+
+ARTICLES.extend(JOURNAL_GUIDES)
 
 for index, a in enumerate(ARTICLES):
     toc = "".join(f'<li><a href="#{anchor}">{escape(title)}</a></li>' for title, anchor in a["toc"])
