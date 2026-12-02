@@ -15,9 +15,6 @@
       <image:loc>https://dearsunday.moriclass.com/images/room-living-plants.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://dearsunday.moriclass.com/images/room-living-room.webp</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://dearsunday.moriclass.com/images/room-living-sofa.webp</image:loc>
     </image:image>
     <image:image>
@@ -49,6 +46,12 @@
     </image:image>
   </url>
   <url>
+    <loc>https://dearsunday.moriclass.com/blog/homestay-cho-2-nguoi-theo-gio-trai-nghiem.html</loc>
+    <image:image>
+      <image:loc>https://dearsunday.moriclass.com/images/room-bedroom-art.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://dearsunday.moriclass.com/blog/homestay-qua-dem-cho-hai-nguoi.html</loc>
     <image:image>
       <image:loc>https://dearsunday.moriclass.com/images/room-living-sofa.webp</image:loc>
@@ -63,7 +66,7 @@
   <url>
     <loc>https://dearsunday.moriclass.com/blog/homestay-thue-theo-gio-ha-noi.html</loc>
     <image:image>
-      <image:loc>https://dearsunday.moriclass.com/images/room-living-room.webp</image:loc>
+      <image:loc>https://dearsunday.moriclass.com/images/room-cozy-details.webp</image:loc>
     </image:image>
   </url>
   <url>
